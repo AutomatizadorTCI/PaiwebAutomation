@@ -25,7 +25,7 @@ Framework de automatización de pruebas QA para la aplicación móvil **PAIWEB**
 
 ### Software Requerido
 
-- **Java 17+** - [Descargar](https://www.oracle.com/java/technologies/downloads/)
+- **Java 8+** - [Descargar](https://www.oracle.com/java/technologies/downloads/)
 - **Android SDK** - Emulador o dispositivo Android 16+
 - **Node.js + Appium** - `npm install -g appium`
 - **adb (Android Debug Bridge)** - Incluido en Android SDK
