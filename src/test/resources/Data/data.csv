@@ -1,0 +1,12 @@
+escenario,numeroDocumento,contrasena,tipoDocumento,nombre,fechaNacimiento,celular,direccion
+credenciales validas,1121886771,Pruebas123*
+credenciales invalidas,9999999999,PasswordInvalida123
+usuario admin,1122334455,AdminPassword123*
+paciente registrado,277465214,,CC: Cédula de ciudadanía,Juana,01/01/1990,,Parcela Ignacio, 9 Puerta 706
+paciente registrado,438113730,,CC: Cédula de ciudadanía,Elvira,01/01/1990,,Paseo Sergio, 8 Puerta 697
+paciente registrado,969060624,,CC: Cédula de ciudadanía,Magdalena,01/01/1990,,Prolongación Alfredo 8 Esc. 594
+paciente registrado,691157058,,CC: Cédula de ciudadanía,Pilar,01/01/1990,,Sección Leonor Fonseca 2 Puerta 673
+paciente registrado,298607584,,CC: Cédula de ciudadanía,Amalia,01/01/1990,,Torrente Juan s/n. Esc. 512
+paciente registrado,892582191,,CC: Cédula de ciudadanía,Sara,01/01/1990,,Rampa Adriana Téllez 7 Esc. 443
+paciente registrado,310709695,,CC: Cédula de ciudadanía,Rubén,01/01/1990,,Caserio Roberto Vélez, 2 Puerta 168
+paciente registrado,172752833,,CC: Cédula de ciudadanía,Claudio,01/01/1990,,Solar Emilio Girón, 9 Esc. 453
