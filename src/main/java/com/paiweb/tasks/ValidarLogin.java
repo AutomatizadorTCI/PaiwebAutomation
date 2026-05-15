@@ -15,8 +15,14 @@ public class ValidarLogin implements Task{
     public <T extends net.serenitybdd.screenplay.Actor> void performAs(T actor) {
         actor.attemptsTo(
                 WaitUntil.the(GENERIC_SELECT_LIST, isVisible()).forNoMoreThan(Duration.ofSeconds(30)),
-                Click.on(GENERIC_SELECT_LIST),
-                Click.on(GENERIC_OPTION_LIST.of("BOGOTA SECRETARIA DE SALUD DE BOGOTA")),
+                Click.on(GENERIC_SELECT_LIST)
+        );
+            actor.attemptsTo(
+                    WaitUntil.the(GENERIC_OPTION_LIST.of("MINISTERIO DE SALUD Y PROTECCION SOCIAL"), isVisible()).forNoMoreThan(Duration.ofSeconds(5)),
+                    Click.on(GENERIC_OPTION_LIST.of("MINISTERIO DE SALUD Y PROTECCION SOCIAL"))
+            );
+
+        actor.attemptsTo(
                 Click.on(BUTTON.of("Continuar"))
         );
     }
@@ -25,4 +31,3 @@ public class ValidarLogin implements Task{
         return new ValidarLogin();
     }
 }
-

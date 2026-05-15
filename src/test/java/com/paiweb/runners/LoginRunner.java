@@ -9,7 +9,7 @@ import org.junit.runner.RunWith;
 @CucumberOptions(
         glue = "com.paiweb.stepDefinitions",
         features = "src/test/resources/features/Login.feature",
-        tags = "",
+        tags = "@loginExitoso",
         snippets = CucumberOptions.SnippetType.CAMELCASE
 )
 public class LoginRunner {

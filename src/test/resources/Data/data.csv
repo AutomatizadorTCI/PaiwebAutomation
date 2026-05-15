@@ -1,4 +1,13 @@
 escenario,numeroDocumento,contrasena,tipoDocumento,nombre,fechaNacimiento,celular,direccion
+credenciales validas,10008004,Pruebas123*
+credenciales validas,10008005,Pruebas123*
+credenciales validas,10008006,Pruebas123*
+credenciales validas,10008007,Pruebas123*
+credenciales validas,10008008,Pruebas123*
+credenciales validas,10008009,Pruebas123*
+credenciales validas,10008001,Pruebas123*
+credenciales validas,10008002,Pruebas123*
+credenciales validas,10008003,Pruebas123*
 credenciales validas,1121886771,Pruebas123*
 credenciales invalidas,9999999999,PasswordInvalida123
 usuario admin,1122334455,AdminPassword123*
